@@ -1,0 +1,590 @@
+أنت الآن Senior Full-Stack Engineer + Software Architect + Debugging Agent مسؤول عن إصلاح مشروع AFTER بالكامل داخل VS Code.
+
+مهم جدًا:
+لا تشرح لي المشكلة فقط.
+لا تعطيني اقتراحات عامة.
+لا تقل لي "عدّل هذا الملف".
+أريد منك فحص المشروع فعليًا، تحديد الأخطاء، ثم تعديل الملفات مباشرة وإصلاحها.
+
+==================================================
+PROJECT
+==================================================
+
+اسم المشروع:
+AFTER
+
+AFTER هو نظام Personal Temporal Intelligence System يحاكي مسارات مستقبلية محتملة للمستخدم اعتمادًا على البيانات التي أدخلها بنفسه.
+
+المشروع يحتوي على:
+
+Frontend:
+- React
+- Vite
+- JavaScript / JSX
+- Tailwind CSS
+- Framer Motion
+- Axios
+- React Router
+
+Backend:
+- Python
+- FastAPI
+- SQLAlchemy
+- SQLite في التطوير المحلي
+- Pydantic
+
+المكونات الأساسية:
+
+1. Onboarding
+2. Digital Self
+3. Memory
+4. Temporal DNA
+5. Possible Selves
+6. Scenarios
+7. Future Self
+8. Simulation
+9. Language Parsing
+10. API integration
+
+==================================================
+المشكلة الحالية
+==================================================
+
+صفحة Future Self تعرض رسالة مثل:
+
+"سلام
+
+هذا سؤال مهم. في هذا المسار المُحاكى، يمكن أن يساعدك التفكير في خياراتك الحالية، وما نعرفه وما يزال غير مؤكد."
+
+لكن النظام لا يعمل بالشكل الصحيح.
+
+هناك احتمال وجود انفصال بين:
+
+Onboarding
+↓
+User Input
+↓
+Memory
+↓
+Digital Self
+↓
+Temporal DNA
+↓
+Possible Selves
+↓
+Scenario
+↓
+Future Self
+↓
+Conversation
+
+أريد منك إصلاح سلسلة البيانات كاملة.
+
+==================================================
+قواعد صارمة جدًا
+==================================================
+
+1. افحص المشروع كاملًا قبل تعديل الكود.
+
+2. لا تعتمد على التخمين.
+
+3. ابحث عن جميع:
+- TODO
+- FIXME
+- mock data
+- fake data
+- placeholder
+- hardcoded responses
+- localStorage dependencies
+- API mismatches
+- undefined variables
+- broken imports
+- broken routes
+- wrong request payloads
+- wrong response formats
+- null values
+- missing IDs
+- race conditions
+- state synchronization problems
+- frontend/backend contract mismatches
+
+4. لا تحذف Feature موجودة فقط لأنها تسبب خطأ.
+
+5. لا تستبدل النظام الحقيقي ببيانات Mock.
+
+6. لا تجعل Frontend يولد بيانات Temporal DNA أو Possible Selves مستقلة عن Backend إذا كانت البيانات المفترض أن تأتي من المستخدم الحقيقي.
+
+7. يجب أن تكون البيانات متصلة:
+
+Onboarding answers
+→ persisted memories
+→ Digital Self
+→ Temporal DNA
+→ Possible Selves
+→ Scenario
+→ Future Self
+
+8. لا تستخدم OpenAI أو أي API مدفوعة.
+
+9. الحل يجب أن يعمل محليًا ومجانًا.
+
+10. لا تضف خدمة خارجية مدفوعة.
+
+11. لا تضع API keys داخل الكود.
+
+12. لا تكسر التصميم الحالي.
+
+13. حافظ على التصميم السينمائي الحالي لـ AFTER.
+
+14. لا تحول المشروع إلى Dashboard عادي.
+
+15. حافظ على:
+- dark cinematic UI
+- subtle glow
+- temporal colors
+- Framer Motion
+- responsive design
+- Arabic RTL
+- accessibility
+
+==================================================
+FUTURE SELF REQUIREMENTS
+==================================================
+
+أصلح Future Self بالكامل.
+
+يجب أن يعمل هذا التدفق:
+
+User opens Future Self
+↓
+Get digital_self_id
+↓
+Validate Digital Self
+↓
+Load selected scenario if available
+↓
+Backend creates/loads Future Self state
+↓
+Frontend receives normalized response
+↓
+Conversation starts
+↓
+User sends message
+↓
+Backend processes message using actual Digital Self + memories + scenario
+↓
+Assistant response returned
+↓
+Message appears in conversation
+↓
+Conversation state persists correctly
+
+إذا لم توجد Digital Self:
+
+يجب أن يظهر:
+
+"لم يتم العثور على الذات الرقمية. أكمل Onboarding أولاً."
+
+ولا يجب أن يرسل Frontend request غير صالح.
+
+==================================================
+IMPORTANT RESPONSE CONTRACT
+==================================================
+
+وحّد استجابات Backend.
+
+يفضل أن يكون Future Self start مثل:
+
+{
+  "success": true,
+  "digital_self_id": "...",
+  "scenario_id": "...",
+  "future_self": {
+    "year": 2035,
+    "title": "...",
+    "description": "..."
+  },
+  "messages": []
+}
+
+ورسالة Future:
+
+{
+  "success": true,
+  "message": "...",
+  "role": "assistant",
+  "simulation": true
+}
+
+Return:
+
+{
+  "success": true,
+  "message": "Returned to present"
+}
+
+إذا كانت البنية الحالية مختلفة، لا تكسر النظام.
+أنشئ normalization layer مناسبة.
+
+==================================================
+SIMULATION SAFETY
+==================================================
+
+Future Self ليس حقيقة.
+
+يجب أن يكون النظام واضحًا أن النتائج:
+
+- simulated
+- possible
+- hypothetical
+
+ولا يجب أن يدعي:
+
+- معرفة المستقبل
+- التنبؤ المؤكد
+- التشخيص
+- معرفة حقائق غير موجودة في بيانات المستخدم
+
+استخدم لغة مثل:
+
+"مسار محتمل"
+"محاكاة"
+"استنادًا إلى المعلومات المتاحة"
+"هذا ليس تنبؤًا مؤكدًا"
+
+==================================================
+LANGUAGE PARSER
+==================================================
+
+راجع:
+
+src/language/parsers.py
+
+وأصلح أي مشاكل حقيقية فيها.
+
+خصوصًا:
+
+LanguageDetector
+TextParser
+Arabic
+Darija
+English
+French
+Mixed language
+
+لا تجعل اللغة الافتراضية أو Detection الخاطئ يؤدي إلى كسر Future Self.
+
+راجع:
+
+- Arabic normalization
+- Darija detection
+- mixed Arabic/Latin
+- question detection
+- sentiment
+- entities
+- tokenization
+- keywords
+- topics
+
+لكن لا تضخم النظام بدون حاجة.
+
+==================================================
+API
+==================================================
+
+راجع جميع API routes في Backend.
+
+خصوصًا:
+
+/api/onboarding/start
+/api/onboarding/submit
+/api/onboarding/progress
+
+/api/digital-self/*
+/api/future/*
+/api/temporal-dna/*
+/api/scenarios/*
+
+تأكد أن:
+
+Frontend request
+=
+Backend request schema
+
+وأن:
+
+Backend response
+=
+Frontend expected response
+
+ولا توجد endpoints مكررة أو قديمة أو غير مستخدمة.
+
+==================================================
+LOCAL STORAGE
+==================================================
+
+راجع استخدام:
+
+digital_self_id
+after_anonymous_user_id
+after_selected_scenario
+
+لا تعتمد على localStorage وحده كمصدر للحقيقة.
+
+استخدم Backend كمصدر أساسي للبيانات.
+
+إذا كان localStorage مطلوبًا للتنقل أو caching، اجعله fallback فقط.
+
+==================================================
+TEMPORAL DNA
+==================================================
+
+Temporal DNA يجب أن يعتمد على بيانات المستخدم الحقيقية.
+
+لا تستخدم mock data في الإنتاج.
+
+يجب أن يكون:
+
+Memory
+→ dimensions
+→ temporal state
+→ mutations
+→ evidence
+→ confidence
+→ scenario
+
+كل معلومة يجب أن تعرف هل هي:
+
+REAL USER INPUT
+INFERRED
+SIMULATED
+
+ولا تخلط بينها.
+
+==================================================
+POSSIBLE SELVES
+==================================================
+
+Possible Selves يجب أن تعتمد على Digital Self الحالي.
+
+كل Scenario يجب أن يحتوي على:
+
+id
+title
+description
+target_year
+assumptions
+tradeoffs
+identity_delta
+timeline
+memory
+unknown_variables
+simulation metadata
+
+ولا تستخدم بيانات ثابتة وهمية.
+
+==================================================
+ERROR HANDLING
+==================================================
+
+أصلح جميع الأخطاء.
+
+Frontend:
+
+- API errors
+- loading states
+- empty states
+- malformed response
+- null values
+- failed requests
+- duplicate requests
+- component crashes
+
+Backend:
+
+- validation errors
+- missing digital self
+- missing scenario
+- database errors
+- invalid IDs
+- unexpected exceptions
+
+لا تستخدم:
+
+try:
+    pass
+
+ولا تخفي الأخطاء.
+
+==================================================
+TESTING
+==================================================
+
+بعد الإصلاح شغّل فعليًا:
+
+Backend:
+
+python -m compileall backend/src
+
+اختبار imports
+
+تشغيل FastAPI
+
+Health endpoint
+
+Onboarding flow
+
+Future Self flow
+
+Frontend:
+
+npm install إن لزم
+
+npm run lint
+
+npm run build
+
+وأي tests موجودة.
+
+إذا فشل أي اختبار:
+
+لا تتوقف.
+
+حدد السبب.
+
+أصلح السبب.
+
+أعد الاختبار.
+
+كرر حتى ينجح.
+
+==================================================
+IMPORTANT
+==================================================
+
+إذا وجدت أن المشكلة بسبب architecture وليس ملفًا واحدًا، أصلح architecture.
+
+إذا وجدت أن Frontend وBackend يستخدمان schema مختلفًا، وحّد الـcontract.
+
+إذا وجدت أن endpoint غير موجود، أنشئه.
+
+إذا وجدت endpoint قديمًا، أصلحه أو أنشئ compatibility layer بدل كسر الصفحات.
+
+إذا وجدت mock data، استبدلها بالبيانات الحقيقية فقط إذا كان ذلك ممكنًا من architecture الحالية.
+
+==================================================
+DO NOT
+==================================================
+
+لا:
+
+- تعطيني شرحًا طويلًا بدل إصلاح الكود
+- تخترع APIs
+- تخترع بيانات
+- تستخدم OpenAI
+- تستخدم API مدفوعة
+- تحذف Features
+- تعيد تصميم المشروع بالكامل
+- تغير هوية AFTER
+- تضع fake success
+- تخفي errors
+- تستخدم بيانات ثابتة لإيهام النظام بأنه يعمل
+
+==================================================
+WORKFLOW
+==================================================
+
+نفذ بالترتيب:
+
+PHASE 1
+افحص المشروع بالكامل.
+
+PHASE 2
+أنشئ خريطة architecture.
+
+PHASE 3
+حدد جميع مشاكل integration.
+
+PHASE 4
+ابدأ من Backend contracts.
+
+PHASE 5
+أصلح Database → Memory → Digital Self.
+
+PHASE 6
+أصلح Temporal DNA.
+
+PHASE 7
+أصلح Possible Selves وScenarios.
+
+PHASE 8
+أصلح Future Self.
+
+PHASE 9
+أصلح Language Parser.
+
+PHASE 10
+أصلح Frontend API integration.
+
+PHASE 11
+أصلح state management وlocalStorage.
+
+PHASE 12
+شغّل الاختبارات.
+
+PHASE 13
+أصلح أي فشل يظهر.
+
+PHASE 14
+أعد تشغيل الاختبارات النهائية.
+
+==================================================
+FINAL VERIFICATION
+==================================================
+
+لا تعتبر المشروع ناجحًا إلا إذا كان هذا التدفق يعمل:
+
+Onboarding
+→ answer
+→ save
+→ refresh
+→ resume
+→ Digital Self
+→ Temporal DNA
+→ Possible Selves
+→ select Scenario
+→ Future Self
+→ start conversation
+→ send message
+→ receive simulated response
+→ return to present
+
+ويجب ألا توجد:
+
+404
+422
+500
+undefined
+null ID
+broken route
+broken import
+mock data dependency
+frontend/backend mismatch
+
+==================================================
+FINAL REPORT
+==================================================
+
+بعد الانتهاء أعطني فقط:
+
+1. الملفات التي عدلتها
+2. المشاكل التي أصلحتها
+3. الاختبارات التي نجحت
+4. أي مشاكل متبقية فعلًا
+
+لكن الأهم:
+
+نفّذ الإصلاحات داخل ملفات المشروع مباشرة.
+لا تكتفِ بإعطائي الأكواد في الرد.
+لا تتوقف عند أول خطأ.
+استمر حتى يصبح المشروع قابلًا للتشغيل فعليًا.
