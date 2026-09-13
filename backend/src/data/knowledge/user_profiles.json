@@ -1,0 +1,63 @@
+{
+  "version": "3.0",
+  "profiles": {},
+  "default_template": {
+    "personal_info": {
+      "name": "",
+      "age": 0,
+      "gender": "",
+      "location": "",
+      "occupation": ""
+    },
+    "personality": {
+      "traits": {},
+      "communication_style": "",
+      "emotional_intelligence": 0,
+      "risk_tolerance": 0,
+      "reflectiveness": 0,
+      "social_preference": 0,
+      "openness": 0,
+      "conscientiousness": 0
+    },
+    "values": [],
+    "goals": [],
+    "fears": [],
+    "habits": {},
+    "relationships": {
+      "type": "",
+      "status": "",
+      "importance": 0
+    },
+    "life_experiences": {
+      "major_events": [],
+      "turning_points": [],
+      "lessons_learned": []
+    },
+    "cultural_background": {
+      "country": "",
+      "language": "",
+      "traditions": []
+    },
+    "emotional_state": {
+      "current_mood": "",
+      "overall_satisfaction": 0,
+      "stress_level": 0
+    },
+    "conversation_history": [],
+    "preferences": {
+      "topics": [],
+      "communication_style": "",
+      "depth_preference": 0
+    },
+    "development": {
+      "growth_areas": [],
+      "achievements": [],
+      "challenges": [],
+      "aspirations": []
+    },
+    "created_at": "",
+    "updated_at": "",
+    "interaction_count": 0,
+    "last_interaction": ""
+  }
+}
